@@ -1,0 +1,27 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.log
+
+# KiCad backups and local files
+*-backups/
+*.lck
+*.kicad_prl
+*.bak
+*.sch-bak
+*.kicad_pcb-bak
+_autosave-*
+fp-info-cache
+
+# Altium / EasyEDA temp files
+History/
+Project Logs for */
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
